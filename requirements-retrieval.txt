@@ -1,0 +1,8 @@
+# Offline experiment only. Install in a separate environment.
+httpx==0.29.0
+ipykernel==7.4.0
+langchain-core==1.9.5
+langsmith==0.18.0
+numpy==2.5.1
+pydantic==2.13.4
+pydantic-settings==2.14.2
